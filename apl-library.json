@@ -2,7 +2,7 @@
   "name": "httpunk",
   "package": "httpunk",
   "version": "1.0.0",
-  "title": "مكتبة httpunk — مكتبة httpunk للغة APL للغة APL",
+  "title": "مكتبة httpunk للغة APL",
   "description": "مكتبة httpunk للغة APL. كلمات عربية للغة APL تلف حزمة httpunk.",
   "entry": "httpunk_funcs.py",
   "license": "PSF-2.0",
