@@ -1,20 +1,20 @@
 {
-  "name": "httpunk",
-  "package": "httpunk",
-  "version": "1.0.0",
-  "title": "مكتبة httpunk للغة APL",
-  "description": "مكتبة httpunk للغة APL. كلمات عربية للغة APL تلف حزمة httpunk.",
-  "entry": "httpunk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "httpunk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "httpunk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-httpunk"
+ "name": "httpunk",
+ "package": "httpunk",
+ "version": "1.0.0",
+ "title": "مكتبة httpunk للغة APL",
+ "description": "عميل HTTP مكتوب بلغة Rust لبايثون بأسماء عربية: قراءة الاستجابة وإغلاقها.",
+ "entry": "httpunk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "httpunk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "httpunk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-httpunk"
 }
